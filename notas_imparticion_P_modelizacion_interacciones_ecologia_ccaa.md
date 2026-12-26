@@ -6,7 +6,9 @@
 * **Versión del acto docente:** [Versión 2026-2027](https://github.com/aprendiendo-cosas/P_modelizacion_interacciones_ecologia_ccaa/releases/tag/2026_2027)
 
 * **Dinámica y comprensión:**
-  - Parece que se desenvuelven bien con el Vensim. No me queda claro si entienden el fundamento de lo que hacen o únicamente repiten lo que hay en el guión
+  - Parece que se desenvuelven bien con el Vensim. No me queda claro si entienden el fundamento de lo que hacen o únicamente repiten lo que hay en el guión.
+  
+  - La segunda sesión es un páramo yermo. No viene casi nadie y muestran un interés cercano a cero.
   
     
   

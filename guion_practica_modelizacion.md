@@ -8,8 +8,10 @@
 
 ![portada](https://raw.githubusercontent.com/aprendiendo-cosas/P_modelizacion_interacciones_ecologia_ccaa/refs/tags/2025_2026/imagenes/portada.png)
 
+[TOC]
 
-## Objetivos
+
+## 1. Objetivos
 
 Esta práctica tiene los siguientes objetivos:
 + Disciplinares:
@@ -31,7 +33,7 @@ Esta práctica tiene los siguientes objetivos:
   + Conocer el funcionamiento de Vensim como herramienta para realizar modelos basados en procesos. 
 
 
-## Contextualización ecológica
+## 2. Contextualización ecológica
 
 El contexto ecológico de esta práctica es el bloque de temas de teoría en los que abordamos la dinámica poblacional y las interacciones interespecíficas. En concreto, para entender bien lo que hacemos aquí deberás estar familiarizado con los siguientes temas:
 
@@ -42,7 +44,7 @@ El contexto ecológico de esta práctica es el bloque de temas de teoría en los
 
 
 
-## Modelos basados en procesos
+## 3. Modelos basados en procesos
 
 Los modelos son representaciones simplificadas de la realidad que nos ayudan a conocerla mejor. En nuestro caso los modelos ecológicos nos ayudan a comprender cómo funcionan los ecosistemas.
 
@@ -85,18 +87,17 @@ En esta práctica utilizaremos modelos temporalmente explícitos. En dichos mode
 
 
 
-## Software para construir modelos
+## 4. Software para construir modelos
 
 Al igual que usamos los SIG para representar los cambios de ciertas variables ambientales en el domino del espacio, existen herramientas informáticas que nos permiten hacer lo mismo a lo largo del tiempo. Estas herramientas son las que usamos para generar modelos basados en procesos (la palabra proceso lleva implícita la componente temporal). En nuestro caso usaremos dos herramientas:
 + **Vensim** es una potente aplicación que permite simular multitud de situaciones de la realidad (no solo en el ámbito de la ecología, sino también en la ingeniería). Tiene una versión gratuita que puedes descargar [aquí ](https://vensim.com/free-download/#ple)(selecciona PLE y pon un correo. Te enviarán un mensaje con un enlace para descargar el instalable). Es una aplicación muy fácil de usar. Abajo tienes algunas pinceladas para iniciarte en su manejo:
   + [Este](https://www.youtube.com/watch?v=XlVCUF7IzGI) vídeo muestra gráficamente los principales elementos del programa. 
   + En [este](https://github.com/aprendiendo-cosas/P_modelizacion_interacciones_ecologia_ccaa/raw/2025_2026/descargables/instrucciones_vensim.pdf) documento (preparado por el profesor Diego Jordano Barbudo) puedes ver una descripción detallada de las principales herramientas que usaremos de Vensim. 
-  
 + **Stella** es muy parecido al anterior, pero no dispone de versión gratuita. No lo vamos a usar directamente, pero veremos algunos ejemplos de modelos hechos con esta herramienta que están disponibles en internet. 
 
 
 
-## Secuencia de acciones de la práctica
+## 5. Secuencia de acciones de la práctica
 
 Durante esta práctica iremos comprobando cómo se "construye" una comunidad ecológica paso a paso. Partiremos de una población de una única especie que crece exponencialmente. Luego veremos cómo evoluciona esa población si añadimos competencia intraespecífica. Añadiremos más especies que interactúan de diferentes maneras: unas depredan a otras y unas compiten con otras. En todos los casos analizaremos mediante modelos de procesos cómo las interacciones modifican la dinámica poblacional. 
 
@@ -113,7 +114,7 @@ En las siguientes secciones se muestran los distintos estados "evolutivos" de lo
 
 
 
-## 1. Crecimiento exponencial de una población de conejos
+### 5.1. Crecimiento exponencial de una población de conejos
 
 En esta simulación veremos cómo crece una población sin ningún tipo de relación con el entorno. Aunque sabemos que esto no ocurre en realidad, tiene interés realizarla porque nos permite ver la magnitud de la idea de crecimiento exponencial. Cualquier entidad biológica que vive sin limitación crecerá exponencialmente. Esto ocurre solo en circunstancias en las que un organismo tiene a su disposición recursos ilimitados. 
 
@@ -168,7 +169,7 @@ Para construir el modelo empezamos haciendo lo siguiente:
 
 
 
-## 2. Crecimiento logístico de una población de conejos
+### 5.2. Crecimiento logístico de una población de conejos
 
 Creamos un modelo de crecimiento logístico para el conejo. Contemplamos en este caso la competencia intraespecífica. Esto implica definir la capacidad de carga del sistema. Al contemplar este tipo de interacción veremos cómo el crecimiento exponencial pasa a ser logístico. Para ello hemos de crear y/o modificar los siguientes elementos del modelo ya existente:
 
@@ -182,7 +183,7 @@ Creamos un modelo de crecimiento logístico para el conejo. Contemplamos en este
 
 
 
-## 3. Comunidad con dos especies y depredación: linces depredando conejos y conejos creciendo exponencialmente (sin competencia intraespecífica)
+### 5.3. Comunidad con dos especies y depredación: linces depredando conejos y conejos creciendo exponencialmente (sin competencia intraespecífica)
 
 1. Abrimos el modelo *1_conejo_exponencial.mdl*
 2. Incorporalos los siguientes elementos: 
@@ -213,7 +214,7 @@ Creamos un modelo de crecimiento logístico para el conejo. Contemplamos en este
 
 
 
-## 4. Comunidad con dos especies y depredación: linces depredando conejos y conejos creciendo logísticamente (con competencia intraespecífica)
+### 5.4. Comunidad con dos especies y depredación: linces depredando conejos y conejos creciendo logísticamente (con competencia intraespecífica)
 
 1. Partimos del modelo anterior (*3_conejo_exponencial_lince.mdl*) sobre el que incoraremos el "freno" provocado por la competencia intraespecífica: capacidad de carga del medio los conejos:
 1.1.  Creamos variable *capacidad de carga conejos* y le damos el valor de 2000 (usando el botón "equations")
@@ -224,7 +225,7 @@ Creamos un modelo de crecimiento logístico para el conejo. Contemplamos en este
 
 
 
-## 5. Comunidad con tres especies, depredación y caza
+### 5.5 Comunidad con tres especies, depredación y caza
 
 El objetivo de este modelo es analizar cómo afecta a la dinámica de tres especies la extracción de ejemplares mediante la caza. La comunidad objetivo está formada por hierba, herbívoros y carnívoros. Las poblaciones de herbáceas están limtadas por la disponibilidad de agua (que no se puede controlar en el modelo). Las de herbívoros vienen controladas por las poblaciones de hierba. Y las de depredadores por las de presas. Esta ocasión no construiremos ningún modelo, sino que usaremos uno existente. Está disponible en [esta](https://exchange.iseesystems.com/public/creativelearningexchange/predator-prey-biomass-levelc/index.html#page1) web. Analizaremos las consecuencias que tiene la caza de depredadores y de presas en este sistema. Concretamente realizaremos los siguientes experimentos:
 + Ejecutar el modelo sin cazar presas ni depredadores. ¿qué dinámica se presenta al final?
@@ -233,7 +234,7 @@ El objetivo de este modelo es analizar cómo afecta a la dinámica de tres espec
 + A continuación ejecutamos el modelo de manera que cambiamos los parámetros cad 5 años. Intentamos generar más estabilidad en el sistema mediante la retirada de presas y de depredadores. 
 + Por último, ejecutamos el modelo teniendo en cuenta una serie de perturbaciones que ocurren el sistema de imprevisto. Veremos cómo aparecen sequías, enfermedades en las presas, etc. Además, los cazadores y habitantes de la zona nos irán avisando de sus necesidades. Debemos de trata de atenderlas intentando que las dinámicas poblacionales de las tres especies que conforman el modelo no se vean afectadas. 
 
-## 6. Comunidad con dos especies que compiten entre sí y con un depredador. Concepto de nicho ecológico.
+### 5.6. Comunidad con dos especies que compiten entre sí y con un depredador. Concepto de nicho ecológico.
 
 Aquí estudiaremos el impacto que tiene la competencia interespecífica en una comunidad de crustaceos en un ambiente intermareal. Usaremos un modelo disponible en [esta](http://virtualbiologylab.org/ModelsHTML5/BarnacleCompetition/BarnacleCompetitionModel.html) web. Para entender bien el proceso que ocurre en este ejemplo, debemos conocer también el concepto de nicho ecológico. [Este](https://es.khanacademy.org/science/ap-biology/ecology-ap/community-ecology/a/niches-competition) artículo de Khan Academy lo explica muy bien. 
 
@@ -256,7 +257,7 @@ Haremos los siguientes experimentos en el modelo anterior:
 
 
 
-## 7. Conexión de la práctica con el trabajo sobre tipos de ecosistemas
+## 6. Conexión de la práctica con el trabajo sobre tipos de ecosistemas
 
 Si has leído el guión hasta aquí y has hecho lo que en él se indica, te habrás familiarizado con el uso de Vensim. Si has ejecutado los modelos anteriores, habrás comprobado cómo las poblaciones de las especies estudiadas se hacen más estables conforme se van añadiendo interacciones interespecíficas.
 
@@ -294,7 +295,7 @@ Los parámetros del modelo son diferentes para cada tipo de ecosistema. He asign
 
 En las siguientes secciones podrás descargar el modelo correspondiente a tu ecosistema, así como ver preguntas concretas que deberéis abordar. Los resultados obtenidos servirán para el trabajo de prácticas que nos permitirá caracterizar los distintos tipos de ecosistemas de Sierra Nevada.
 
-### Encinares
+### 6.1 Encinares
 
 [Aquí](https://github.com/aprendiendo-cosas/P_modelizacion_interacciones_ecologia_ccaa/raw/2025_2026/descargables/encinar.mdl.zip) puedes descargar el modelo para encinar que tiene los parámetros mostrados en la tabla anterior. 
 
@@ -312,7 +313,7 @@ Para obtener información relevante sobre los encinares de Sierra Nevada en esta
 
 
 
-### Robledales de *Quercus pyrenaica*
+### 6.2 Robledales de *Quercus pyrenaica*
 
 [Aquí](https://github.com/aprendiendo-cosas/P_modelizacion_interacciones_ecologia_ccaa/raw/2025_2026/descargables/robledal.mdl.zip) puedes descargar el modelo para en robledal que tiene los parámetros mostrados en la tabla anterior.
 
@@ -337,7 +338,7 @@ Para obtener información relevante sobre los robledales de Sierra Nevada en est
 
   
 
-### Enebral-piornal
+### 6.3 Enebral-piornal
 
 [Aquí](https://github.com/aprendiendo-cosas/P_modelizacion_interacciones_ecologia_ccaa/raw/2025_2026/descargables/enebral.mdl.zip) puedes descargar el modelo para los enebrales-piornales que tiene los parámetros de la tabla anterior. 
 
@@ -353,7 +354,7 @@ Para obtener información relevante sobre los enebrales de Sierra Nevada en esta
 
 
 
-### Matorrales de media montaña
+### 6.4 Matorrales de media montaña
 
 [Aquí](https://github.com/aprendiendo-cosas/P_modelizacion_interacciones_ecologia_ccaa/raw/2025_2026/descargables/matorral.mdl.zip) puedes descargar el modelo para los enebrales-piornales que tiene los parámetros de la tabla anterior. 
 
@@ -369,7 +370,7 @@ Para obtener información relevante sobre los matorrales de Sierra Nevada en est
 
 
 
-### Pinares de repoblación
+### 6.5 Pinares de repoblación
 
 [Aquí](https://github.com/aprendiendo-cosas/P_modelizacion_interacciones_ecologia_ccaa/raw/2025_2026/descargables/pinar.mdl.zip) puedes descargar el modelo para los pinares de repoblación que tienen los parámetros mostados en la tabla anterior. 
 
@@ -385,7 +386,7 @@ Para obtener información relevante sobre los pinares de repoblación de Sierra 
 
 
 
-### Pastizales alpinos
+### 6.6 Pastizales alpinos
 
 [Aquí](https://github.com/aprendiendo-cosas/P_modelizacion_interacciones_ecologia_ccaa/raw/2025_2026/descargables/pastizales.mdl.zip) puedes descargar el modelo para pastizales alpinos que tiene los parámetros de la tabla anterior. 
 
@@ -402,7 +403,7 @@ Para obtener información relevante sobre los pastizales alpinos de Sierra Nevad
 
 
 
-### Bosque de ribera
+### 6.7 Bosque de ribera
 
 [Aquí](https://github.com/aprendiendo-cosas/P_modelizacion_interacciones_ecologia_ccaa/raw/2025_2026/descargables/bosque_ribera.mdl.zip) puedes descargar el modelo para los bosques de ribera que tiene los parámetros de la tabla anterior. 
 
@@ -419,7 +420,7 @@ Para obtener información relevante sobre los bosques de ribera de Sierra Nevada
 
 
 
-### Borreguiles
+### 6.8 Borreguiles
 
 [Aquí](https://github.com/aprendiendo-cosas/P_modelizacion_interacciones_ecologia_ccaa/raw/2025_2026/descargables/borreguiles.mdl.zip) puedes descargar el modelo para los borreguiles que tiene los parámetros de la tabla anterior. 
 
